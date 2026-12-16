@@ -1,2 +1,5 @@
 messy_test/
 __pycache__/
+
+venv/
+__pycache__/
